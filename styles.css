@@ -4,6 +4,9 @@
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
+
+	/* ===== tmp style ===== */
+	outline: 3px solid black;
 }
 
 :root {
@@ -11,6 +14,36 @@
 }
 
 body {
+	/* ===== reset ===== */
 	line-height: 1.5;
 	-webkit-font-smoothing: antialiased;
+
+	/* ===== styles ===== */
+	min-height: 100vh;
+	width: clamp(700px, 100vw, 1500px);
+	margin: auto;
+
+	display: grid;
+	grid-template: 200px calc(100% - 200px) / repeat(5, 1fr);
+}
+
+.sidebar {
+	grid-area: 1 / 1 / -1 / 2;
+
+	/* ===== tmp style ===== */
+	background-color: #f00;
+}
+
+header {
+	grid-area: 1 / 2 / 2 / -1;
+
+	/* ===== tmp style ===== */
+	background-color: #0f0;
+}
+
+main {
+	grid-area: 2 / 2 / -1 / -1;
+
+	/* ===== tmp style ===== */
+	background-color: #00f;
 }
